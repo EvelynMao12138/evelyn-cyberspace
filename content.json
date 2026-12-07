@@ -280,7 +280,10 @@
           "desc": "I interviewed Neville Hogan about MIT-MANUS to explore how robotic arms and games can support stroke rehabilitation. I turned the interview into a science comic, which was collected by the MIT Museum.",
           "image": "mit-manus-comic-cover.png",
           "imageFit": "cover",
-          "status": "Interview / Science Comic"
+          "status": "Interview / Science Comic",
+          "url": "mit-manus.html",
+          "cta": "View Details",
+          "internal": true
         },
         {
           "name": "Pocket Pixie",
